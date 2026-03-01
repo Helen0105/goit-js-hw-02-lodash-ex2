@@ -1,0 +1,1 @@
+# goit-js-hw-02-lodash-ex2
